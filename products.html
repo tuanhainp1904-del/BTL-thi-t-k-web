@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Sản Phẩm - Nông Sản Tươi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header (same as index.html) -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🌾 Nông Sản Tươi</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="products.html" class="active">Sản phẩm</a></li>
+                    <li><a href="farmers.html">Nông dân</a></li>
+                    <li><a href="#about">Về chúng tôi</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Tìm kiếm sản phẩm...">
+                    <button>🔍</button>
+                </div>
+                <a href="#cart" class="cart-icon">🛒 <span class="cart-count">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-detail-grid">
+                <!-- Product Images -->
+                <div class="product-images">
+                    <div class="main-image">
+                        <img src="images copy.jpeg" alt="Rau cải xanh">
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="images-4 copy.jpeg" alt="Thumbnail 1">
+                        <img src="images-5 copy.jpeg" alt="Thumbnail 2">
+                        <img src="images-6 copy.jpeg" alt="Thumbnail 3">
+                        <img src="images-7 copy.jpeg" alt="Thumbnail 4">
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-details-info">
+                    <div class="product-badges">
+                        <span class="badge organic">Hữu cơ</span>
+                        <span class="badge vietgap">VietGAP</span>
+                    </div>
+                    <h2>Rau Cải Xanh Hữu Cơ</h2>
+                    <div class="product-rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                        <span class="rating-text">4.8/5 (127 đánh giá)</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">25,000đ</span>
+                        <span class="unit">/kg</span>
+                    </div>
+
+                    <!-- Origin Info -->
+                    <div class="origin-info">
+                        <h3>📍 Nguồn gốc xuất xứ</h3>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <strong>Nông trại:</strong>
+                                <p>Trang trại Bác Hùng</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Địa điểm:</strong>
+                                <p>Đà Lạt, Lâm Đồng</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Thu hoạch:</strong>
+                                <p>Hôm nay, 17/11/2025</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Chứng nhận:</strong>
+                                <p>VietGAP, Hữu cơ</p>
+                            </div>
+                        </div>
+                        <button class="btn-trace">📱 Quét mã truy xuất nguồn gốc</button>
+                    </div>
+
+                    <!-- Order Options -->
+                    <div class="order-options">
+                        <div class="quantity-selector">
+                            <label>Số lượng (kg):</label>
+                            <div class="quantity-input">
+                                <button class="qty-btn minus">-</button>
+                                <input type="number" value="1" min="1">
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                        </div>
+
+                        <div class="delivery-options">
+                            <label>Tùy chọn giao hàng:</label>
+                            <select>
+                                <option>Giao hàng tiêu chuẩn (1-2 ngày)</option>
+                                <option>Giao hàng nhanh (trong ngày)</option>
+                                <option>Nhận tại trang trại</option>
+                            </select>
+                        </div>
+
+                        <div class="payment-options">
+                            <label>Phương thức thanh toán:</label>
+                            <div class="payment-methods">
+                                <label class="payment-method">
+                                    <input type="radio" name="payment" value="cod" checked>
+                                    <span>💵 Thanh toán khi nhận hàng</span>
+                                </label>
+                                <label class="payment-method">
+                                    <input type="radio" name="payment" value="bank">
+                                    <span>🏦 Chuyển khoản ngân hàng</span>
+                                </label>
+                                <label class="payment-method">
+                                    <input type="radio" name="payment" value="momo">
+                                    <span>📱 Ví điện tử (MoMo, ZaloPay)</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button class="btn-add-to-cart">🛒 Thêm vào giỏ hàng</button>
+                        <button class="btn-buy-now">⚡ Mua ngay</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Description -->
+            <div class="product-description">
+                <h3>Mô tả sản phẩm</h3>
+                <p>Rau cải xanh hữu cơ được trồng tại Đà Lạt với khí hậu mát mẻ, không sử dụng thuốc trừ sâu hóa học. Sản phẩm được thu hoạch vào buổi sáng sớm, đảm bảo độ tươi ngon và dinh dưỡng cao nhất.</p>
+                
+                <h4>Lợi ích sức khỏe:</h4>
+                <ul>
+                    <li>Giàu vitamin A, C, K và khoáng chất</li>
+                    <li>Hỗ trợ tiêu hóa và giảm cân</li>
+                    <li>Tăng cường hệ miễn dịch</li>
+                    <li>An toàn cho trẻ em và phụ nữ mang thai</li>
+                </ul>
+
+                <h4>Hướng dẫn bảo quản:</h4>
+                <p>Rửa sạch, để khô và bảo quản trong ngăn mát tủ lạnh. Sử dụng trong vòng 3-5 ngày để đảm bảo độ tươi ngon.</p>
+            </div>
+
+            <!-- Reviews Section -->
+            <div class="reviews-section">
+                <h3>Đánh giá từ khách hàng</h3>
+                <div class="reviews-list">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <strong>Nguyễn Thị Mai</strong>
+                            <span class="review-stars">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="review-date">15/11/2025</p>
+                        <p class="review-text">Rau rất tươi và sạch, giao hàng nhanh. Gia đình tôi rất hài lòng!</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <strong>Trần Văn Hùng</strong>
+                            <span class="review-stars">⭐⭐⭐⭐⭐</span>
+                        </div>
+                        <p class="review-date">12/11/2025</p>
+                        <p class="review-text">Chất lượng tốt, giá cả hợp lý. Sẽ ủng hộ tiếp!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as index.html) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>🌾 Nông Sản Tươi</h4>
+                    <p>Kết nối nông dân và người tiêu dùng, mang nông sản tươi ngon đến mọi nhà</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Liên kết</h4>
+                    <ul>
+                        <li><a href="#">Về chúng tôi</a></li>
+                        <li><a href="#">Chính sách</a></li>
+                        <li><a href="#">Điều khoản</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Liên hệ</h4>
+                    <p>📞 1900 1234</p>
+                    <p>📧 support@nongsantuoi.vn</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Nông Sản Tươi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
